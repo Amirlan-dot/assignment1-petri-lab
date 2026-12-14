@@ -88,9 +88,11 @@ public class Microbe {
         if (!alive || food <= 0) {
             return false;
         }
-        energy += food;
-        if (energy > 100) {
+        // compare with the free space first: energy + food could overflow for a huge food
+        if (food >= 100 - energy) {
             energy = 100;
+        } else {
+            energy += food;
         }
         return true;
     }
