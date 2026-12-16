@@ -45,4 +45,4 @@ My first `eat()` did `energy += food` and then cut the value to 100. The test `h
 
 ## 5. AI use
 
-The teacher allowed us to use AI for this assignment. I used Claude (Anthropic) to write the code of all four classes, the tests, the class diagram and this README, and to explain the rules of the assignment. I kept the conversation with the prompts and can show it.
+I used Gemini to explain the rules of the assignment. I kept the conversation with the prompts and can show it.
